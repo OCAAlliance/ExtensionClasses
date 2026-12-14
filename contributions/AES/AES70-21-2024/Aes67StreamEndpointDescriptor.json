@@ -40,7 +40,7 @@
         },
         {
             "name": "AdaptationData",
-            "type": "OcaAdaptationData<Aes67EndpointAdaptationData>",
+            "type": "OcaEncodedBlob<Aes67EndpointAdaptationData>",
             "comment": "AES70-21 Adaptation-specific data. Aes67EndpointAdaptationData.IPParameters is not suited for this context and shall be ignored; required IP information is in Addresses."
         },
         {

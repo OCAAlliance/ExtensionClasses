@@ -69,7 +69,7 @@
         },
         {
             "name": "AdaptationData",
-            "type": "OcaTypedBlob<Aes67EndpointAdaptationData>",
+            "type": "OcaEncodedBlob<Aes67EndpointAdaptationData>",
             "comment": "Adaptation-specific connection data, e.g. IP addresses and ports of input and output endpoints. Specific media transport adaptations will define the fine-structure of this OcaBlob."
         },
         {
