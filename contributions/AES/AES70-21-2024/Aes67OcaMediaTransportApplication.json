@@ -22,6 +22,72 @@
     ],
     "methods": [
         {
+            "id": { "level": 3, "index": 21 },
+            "name": "GetEndpoints",
+            "arguments": [],
+            "return_values": [
+                {
+                    "name": "Endpoints",
+                    "type": "OcaList<Aes67OcaMediaStreamEndpoint>"
+                }
+            ],
+            "comment": "Gets the descriptors of all the stream endpoints owned by this media transport application object. Redefines OcaMediaTransportApplication.GetEndpoints with the AES67 endpoint descriptor."
+        },
+        {
+            "id": { "level": 3, "index": 22 },
+            "name": "GetEndpoint",
+            "arguments": [
+                {
+                    "name": "ID",
+                    "type": "OcaMediaStreamEndpointID"
+                }
+            ],
+            "return_values": [
+                {
+                    "name": "Endpoint",
+                    "type": "Aes67OcaMediaStreamEndpoint"
+                }
+            ],
+            "comment": "Retrieves the descriptor of a given stream endpoint. Redefines OcaMediaTransportApplication.GetEndpoint with the AES67 endpoint descriptor."
+        },
+        {
+            "id": { "level": 3, "index": 25 },
+            "name": "AddEndpoint",
+            "arguments": [
+                {
+                    "name": "Endpoint",
+                    "type": "Aes67OcaMediaStreamEndpoint"
+                },
+                {
+                    "name": "InitialStatus",
+                    "type": "OcaMediaStreamEndpointState"
+                }
+            ],
+            "return_values": [
+                {
+                    "name": "Endpoint",
+                    "type": "Aes67OcaMediaStreamEndpoint"
+                }
+            ],
+            "comment": "Adds an Endpoint to this media transport application object. Parameters of the new Endpoint shall be given in the Endpoint parameter; Device shall return the same parameter with the new Endpoint ID filled in. Redefines OcaMediaTransportApplication.AddEndpoint with the AES67 endpoint descriptor."
+        },
+        {
+            "id": { "level": 3, "index": 33 },
+            "name": "SetEndpointAdaptationData",
+            "arguments": [
+                {
+                    "name": "EndpointID",
+                    "type": "OcaMediaStreamEndpointID"
+                },
+                {
+                    "name": "Data",
+                    "type": "OcaEncodedBlob<Aes67EndpointAdaptationData>"
+                }
+            ],
+            "return_values": [],
+            "comment": "Sets the AdaptationData field of the given Endpoint. Redefines OcaMediaTransportApplication.SetEndpointAdaptationData with the AES67 adaptation data."
+        },
+        {
             "id": { "level": 4, "index": 1 },
             "name": "GetEndpointDelayConstraints",
             "arguments": [
